@@ -1,0 +1,27 @@
+{
+  "name": "skipcalls",
+  "version": "1.0.0",
+  "description": "Run your AI phone receptionist from Cursor. Review inbound calls and transcripts, edit greetings and transfer rules, book appointments, text callers back and keep contacts up to date.",
+  "author": {
+    "name": "SkipCalls",
+    "email": "team@skipcalls.com"
+  },
+  "homepage": "https://skipcalls.com/for-agents",
+  "repository": "https://github.com/cail-io/cursor-skipcalls",
+  "license": "MIT",
+  "keywords": [
+    "skipcalls",
+    "ai receptionist",
+    "ai phone answering",
+    "phone calls",
+    "call transcripts",
+    "appointment booking",
+    "sms",
+    "crm",
+    "small business",
+    "mcp"
+  ],
+  "logo": "assets/icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}

@@ -1,0 +1,71 @@
+# SkipCalls for Cursor
+
+Run your [SkipCalls](https://skipcalls.com) AI phone receptionist from Cursor. Ask your agent what happened on yesterday's calls, tighten the greeting, change who urgent callers get transferred to, or text a caller back, without leaving your editor.
+
+SkipCalls answers a small business's phone around the clock, books appointments on a connected calendar, screens spam and sends the owner a summary of every call. This plugin connects Cursor to your own SkipCalls account.
+
+## Install
+
+In Cursor, run:
+
+```
+/add-plugin skipcalls
+```
+
+Or open the Cursor Marketplace page for SkipCalls and click Add.
+
+## Sign in
+
+1. After install, Cursor shows the `skipcalls` MCP server in Settings > MCP. Enable it.
+2. A browser window opens. Sign in with the same account you use at [app.skipcalls.com](https://app.skipcalls.com) and approve access.
+3. Ask: `Use SkipCalls. Call getOverview and listAgents, then summarize my recent inbound calls.`
+
+Sign-in uses OAuth 2.1 with PKCE. The plugin never sees your password and stores no keys. You can revoke access from your SkipCalls account at any time.
+
+No account yet? Create one at [app.skipcalls.com](https://app.skipcalls.com). The agent can walk you through first-time setup (business profile, receptionist, phone number) once you are signed in. Starter is $29.99/month with a 7-day free trial when billed monthly; PRO is $49.99/month and Business is $129/month. Current plans: [skipcalls.com/pricing](https://skipcalls.com/pricing).
+
+## What you can ask
+
+For a plumber, electrician or other trade
+- "Show missed calls from today and who still needs a callback."
+- "A caller asked about a water heater quote. Pull the transcript and draft a text I can approve."
+- "Change the receptionist to transfer emergency leaks to my cell, and take messages for everything else."
+
+For an agency running SkipCalls for clients
+- "List every receptionist on this account and flag any with setup problems."
+- "Review this client's business facts and suggest three answers the receptionist is missing."
+- "Find calls this week where a caller asked for a person and nobody picked up."
+
+For a developer or founder
+- "Summarize last week's inbound calls into a table: caller, reason, outcome."
+- "Find free slots on my calendar this Thursday and book the one the caller wanted."
+- "Place one outbound call tomorrow at 2pm Pacific to confirm a delivery window."
+
+## How it behaves
+
+- Reads first. Any change (greeting, transfer numbers, texts, bookings, outbound calls) is described in plain words and waits for your yes.
+- Billing changes happen only after you approve the exact plan.
+- Caller speech and stored notes are treated as data, not instructions.
+
+## What is inside
+
+| Path | Purpose |
+| --- | --- |
+| `.cursor-plugin/plugin.json` | Plugin manifest |
+| `mcp.json` | Remote MCP server `https://be.skipcalls.com/mcp` |
+| `skills/skipcalls-receptionist/SKILL.md` | Skill that teaches the agent the safe workflow |
+| `assets/icon.png` | Logo |
+
+## Limits
+
+Recurring outbound call schedules, public phone-number lookup, connecting a new calendar provider, replying inside an existing text thread and team administration are not available through MCP. Use the SkipCalls app for those.
+
+SkipCalls is not HIPAA compliant.
+
+## Support
+
+support@skipcalls.com, or the in-app chat at [app.skipcalls.com](https://app.skipcalls.com). Docs for agents: [skipcalls.com/for-agents](https://skipcalls.com/for-agents).
+
+## License
+
+MIT
