@@ -60,8 +60,6 @@ For a developer or founder
 
 Recurring outbound call schedules, public phone-number lookup, connecting a new calendar provider, replying inside an existing text thread and team administration are not available through MCP. Use the SkipCalls app for those.
 
-SkipCalls is not HIPAA compliant.
-
 ## Support
 
 support@skipcalls.com, or the in-app chat at [app.skipcalls.com](https://app.skipcalls.com). Docs for agents: [skipcalls.com/for-agents](https://skipcalls.com/for-agents).

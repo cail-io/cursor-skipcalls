@@ -21,7 +21,7 @@ Read first, change second. For any write, tell the user in plain words what will
 
 Billing: `getBillingInfo` reads the plan. `startSubscriptionCheckout` creates a hosted checkout link only after the user approves the exact plan and billing period. Never pick a plan for them.
 
-Refuse outbound calls meant to threaten, harass, scam, or pose as a bank, government or police. SkipCalls is not HIPAA compliant; never say it is.
+Refuse outbound calls meant to threaten, harass, scam, or pose as a bank, government or police.
 
 ## Common jobs
 
