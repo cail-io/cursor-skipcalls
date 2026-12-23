@@ -1,5 +1,13 @@
 # SkipCalls for Cursor
 
+## First step after connecting
+
+Approved access? Go back to Cursor and send: **"Set up my SkipCalls receptionist"**
+
+Once it is set up, try "Show my missed calls from today" or "Update my business hours to Monday to Friday, 8 to 5".
+
+## What it does
+
 Run your [SkipCalls](https://skipcalls.com) AI phone receptionist from Cursor. Ask your agent what happened on yesterday's calls, tighten the greeting, change who urgent callers get transferred to, or text a caller back, without leaving your editor.
 
 SkipCalls answers a small business's phone around the clock, books appointments on a connected calendar, screens spam and sends the owner a summary of every call. This plugin connects Cursor to your own SkipCalls account.
@@ -18,7 +26,7 @@ Or open the Cursor Marketplace page for SkipCalls and click Add.
 
 1. After install, Cursor shows the `skipcalls` MCP server in Settings > MCP. Enable it.
 2. A browser window opens. Sign in with the same account you use at [app.skipcalls.com](https://app.skipcalls.com) and approve access.
-3. Ask: `Use SkipCalls. Call getOverview and listAgents, then summarize my recent inbound calls.`
+3. Go back to Cursor and send: `Set up my SkipCalls receptionist`
 
 Sign-in uses OAuth 2.1 with PKCE. The plugin never sees your password and stores no keys. You can revoke access from your SkipCalls account at any time.
 
@@ -62,7 +70,7 @@ Recurring outbound call schedules, public phone-number lookup, connecting a new 
 
 ## Support
 
-support@skipcalls.com, or the in-app chat at [app.skipcalls.com](https://app.skipcalls.com). Docs for agents: [skipcalls.com/for-agents](https://skipcalls.com/for-agents).
+team@skipcalls.com, or the in-app chat at [app.skipcalls.com](https://app.skipcalls.com). Docs for agents: [skipcalls.com/for-agents](https://skipcalls.com/for-agents).
 
 ## License
 
