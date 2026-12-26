@@ -1,6 +1,6 @@
 ---
 name: skipcalls-receptionist
-description: Operate a SkipCalls AI phone receptionist through its MCP server. Use when the user mentions SkipCalls, their AI receptionist or answering service, missed or inbound calls, call transcripts, greetings, transfer numbers, business facts the receptionist should know, appointments, texting a caller back, or scheduling a one-time outbound call.
+description: Operate a SkipCalls AI phone receptionist through its MCP server. Use when the user wants to set up or run SkipCalls, or mentions their AI receptionist or answering service, missed or inbound calls, call transcripts, greetings, transfer numbers, business facts the receptionist should know, appointments, texting a caller back, or scheduling a one-time outbound call.
 ---
 
 # SkipCalls AI receptionist
@@ -13,7 +13,12 @@ The user signs in with their own SkipCalls account (OAuth). Never ask for passwo
 
 Call `getOverview` once per session. It returns the current tool list, limits and editing rules. Trust it over this file for tool details. Then call `listAgents` to find the receptionist.
 
-If the account has no receptionist yet, call `onboarding_get_status` and follow the one step it reports. Repeat until it says setup is complete.
+If the account has no receptionist yet, give the owner this link first and stop:
+https://app.skipcalls.com/?onboarding=1
+
+There they set up their receptionist and run a free test call. Do not collect business details or run setup tools before sharing it. When they say setup is done, call `listAgents` once to confirm.
+
+Continue setup in chat only if the owner asks for it. Then call `onboarding_get_status`, do the one step it reports with the owner, and check again only after that step is done.
 
 ## Rules for every write
 

@@ -1,8 +1,10 @@
 # SkipCalls for Cursor
 
+24/7 AI phone receptionist for small businesses. Answers missed calls, books appointments and sends you a summary of each call.
+
 ## First step after connecting
 
-Approved access? Go back to Cursor and send: **"Set up my SkipCalls receptionist"**
+New here? Set up your receptionist at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1), or send this in Cursor to get the link: **"Set up my SkipCalls receptionist"**
 
 Once it is set up, try "Show my missed calls from today" or "Update my business hours to Monday to Friday, 8 to 5".
 
@@ -30,7 +32,7 @@ Or open the Cursor Marketplace page for SkipCalls and click Add.
 
 Sign-in uses OAuth 2.1 with PKCE. The plugin never sees your password and stores no keys. You can revoke access from your SkipCalls account at any time.
 
-No account yet? Create one at [app.skipcalls.com](https://app.skipcalls.com). The agent can walk you through first-time setup (business profile, receptionist, phone number) once you are signed in. Starter is $29.99/month with a 7-day free trial when billed monthly; PRO is $49.99/month and Business is $129/month. Current plans: [skipcalls.com/pricing](https://skipcalls.com/pricing).
+No account yet? Create one at [app.skipcalls.com](https://app.skipcalls.com). Then set up your business, receptionist and phone number at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1). If you would rather do it in chat, ask the agent. Starter is $29.99/month with a 7-day free trial when billed monthly; PRO is $49.99/month and Business is $129/month. Current plans: [skipcalls.com/pricing](https://skipcalls.com/pricing).
 
 ## What you can ask
 
