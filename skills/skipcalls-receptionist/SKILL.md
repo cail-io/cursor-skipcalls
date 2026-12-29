@@ -13,16 +13,21 @@ The user signs in with their own SkipCalls account (OAuth). Never ask for passwo
 
 Call `getOverview` once per session. It returns the current tool list, limits and editing rules. Trust it over this file for tool details. Then call `listAgents` to find the receptionist.
 
-If the account has no receptionist yet, give the owner this link first and stop:
-https://app.skipcalls.com/?onboarding=1
+If the account has no receptionist yet, set up the first one right here in chat:
 
-There they set up their receptionist and run a free test call. Do not collect business details or run setup tools before sharing it. When they say setup is done, call `listAgents` once to confirm.
+1. Call `onboarding_get_status` and follow the one next step it returns. Call it again after every step.
+2. Ask for the business name and what the business does, in one message. Then call `onboarding_create_receptionist` with `businessName` and `industry`. Pass a receptionist name, greeting or call rules only if the owner gave them; never invent them.
+3. Show the owner the draft it returns (name, greeting, call rules) with the returned link exactly as given. To change something, call the tool again with only the changed values; it updates the same draft.
+4. In Cursor the link opens Stripe Checkout, where the owner pays. Never ask for card details in chat. When they say checkout is done, call `onboarding_get_status` and give them the receptionist's phone number.
+5. Then help forward the business phone to that number.
 
-Continue setup in chat only if the owner asks for it. Then call `onboarding_get_status`, do the one step it reports with the owner, and check again only after that step is done.
+The number is assigned automatically once setup is finished, so do not ask the owner to find one. On an account with an active plan, `onboarding_create_receptionist` creates a live receptionist right away: say so before calling it.
+
+If this connection is read-only or has no `onboarding_create_receptionist` tool, give the owner https://app.skipcalls.com/?onboarding=1 to set up on the web instead.
 
 ## Rules for every write
 
-Read first, change second. For any write, tell the user in plain words what will change and wait for a clear yes. Writes include `updateAgent`, `scheduleCall`, `cancelCall`, `sendSms`, `sendCallFollowUp`, `addToContacts`, `bookCalendarSlot`, `cancelAppointment`, `runForwardingTestCall`, and every tool ending in `_create`, `_update`, `_add`, `_delete`, `_reorder` or `_replace`. Send only the fields the user approved.
+Read first, change second. For any write, tell the user in plain words what will change and wait for a clear yes. Writes include `onboarding_create_receptionist` (the owner's answers to the two setup questions are the yes for a draft), `updateAgent`, `scheduleCall`, `cancelCall`, `sendSms`, `sendCallFollowUp`, `addToContacts`, `bookCalendarSlot`, `cancelAppointment`, `runForwardingTestCall`, and every tool ending in `_create`, `_update`, `_add`, `_delete`, `_reorder` or `_replace`. Send only the fields the user approved.
 
 Billing: `getBillingInfo` reads the plan. `startSubscriptionCheckout` creates a hosted checkout link only after the user approves the exact plan and billing period. Never pick a plan for them.
 
