@@ -34,7 +34,7 @@ Pass the trade in the owner's own words as `industry`, for example "plumbing", "
 - Auto repair: ask for year, make, model and the problem, and whether the car can be driven.
 - Cleaning: ask for home or office, size, and one-time or recurring.
 
-English and Spanish: the receptionist detects the caller's language by itself on every plan. No second receptionist is needed.
+English and Spanish: one receptionist can handle both, on every plan. New receptionists usually start in English Only, so when the owner has Spanish-speaking callers, read `voiceRecognition` with `getAgent` once the receptionist is live. If it is `EN`, offer to turn on Multilingual, and after a yes set it to `MULTI` with `updateAgent`.
 
 Team phone line with AI backup: on PRO and up, one number can ring up to four teammates in the SkipCalls mobile app, and the receptionist answers when nobody can. Set up the receptionist here first, then point the owner to the app for the team.
 
