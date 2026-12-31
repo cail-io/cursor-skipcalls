@@ -1,13 +1,13 @@
 ---
 name: skipcalls-receptionist
-description: Operate a SkipCalls AI phone receptionist through its MCP server. Use when the user wants to set up or run SkipCalls, or mentions their AI receptionist or answering service, missed or inbound calls, call transcripts, greetings, transfer numbers, business facts the receptionist should know, appointments, texting a caller back, or scheduling a one-time outbound call.
+description: Set up and run a SkipCalls AI phone receptionist for a small business. Use when the user wants to set up or run SkipCalls, or mentions their AI receptionist or answering service, missed or inbound calls, call transcripts, greetings, transfer numbers, business facts the receptionist should know, appointments, texting a caller back, or scheduling a one-time outbound call.
 ---
 
 # SkipCalls AI receptionist
 
-SkipCalls answers a small business's phone around the clock. It takes caller details, screens spam, books appointments on a connected calendar, transfers urgent callers to a person, and sends the owner a summary. This skill lets you review and run that account from Cursor through the `skipcalls` MCP server (`https://be.skipcalls.com/mcp`).
+SkipCalls answers a small business's phone around the clock. It takes caller details, screens spam, books appointments on a connected calendar, transfers urgent callers to a person, and sends the owner a summary. This skill lets you review and run that account from Grok Bot or Cursor through the `skipcalls` MCP server (`https://be.skipcalls.com/mcp`).
 
-The user signs in with their own SkipCalls account (OAuth). Never ask for passwords or API keys. If the tools are missing, tell the user to enable the `skipcalls` MCP server in Cursor settings and approve the sign-in.
+The user signs in with their own SkipCalls account (OAuth). Never ask for passwords or API keys. If the tools are missing, tell the user to connect SkipCalls again and approve the sign-in (in Cursor, enable the `skipcalls` MCP server in Settings > MCP).
 
 ## First move
 
@@ -18,7 +18,7 @@ If the account has no receptionist yet, set up the first one right here in chat:
 1. Call `onboarding_get_status` and follow the one next step it returns. Call it again after every step.
 2. Ask for the business name and what the business does, in one message. Then call `onboarding_create_receptionist` with `businessName` and `industry`. Pass a receptionist name, greeting or call rules only if the owner gave them; never invent them.
 3. Show the owner the draft it returns (name, greeting, call rules) with the returned link exactly as given. To change something, call the tool again with only the changed values; it updates the same draft.
-4. In Cursor the link opens Stripe Checkout, where the owner pays. Never ask for card details in chat. When they say checkout is done, call `onboarding_get_status` and give them the receptionist's phone number.
+4. In Grok Bot and Cursor the link opens Stripe Checkout, where the owner pays. Never ask for card details in chat. When they say checkout is done, call `onboarding_get_status` and give them the receptionist's phone number.
 5. Then help forward the business phone to that number.
 
 The number is assigned automatically once setup is finished, so do not ask the owner to find one. On an account with an active plan, `onboarding_create_receptionist` creates a live receptionist right away: say so before calling it.

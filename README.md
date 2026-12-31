@@ -1,40 +1,46 @@
-# SkipCalls for Cursor
+# SkipCalls for Grok Bot and Cursor
 
 24/7 AI phone receptionist for small businesses. Answers missed calls, books appointments and sends you a summary of each call.
 
 ## First step after connecting
 
-New here? Send this in Cursor: **"Set up my SkipCalls receptionist"**
+New here? Send this in Grok Bot or Cursor chat: **"Set up my SkipCalls receptionist"**
 
-Cursor asks for your business name and what your business does, saves a draft of your receptionist and shows it to you with a checkout link. Your phone number is assigned once checkout is done. Prefer the browser? Set up at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1).
+It asks for your business name and what your business does, saves a draft of your receptionist and shows it to you with a link to pick a plan. Your phone number is assigned once that is done. Prefer the browser? Set up at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1).
 
 Once it is set up, try "Show my missed calls from today" or "Update my business hours to Monday to Friday, 8 to 5".
 
 ## What it does
 
-Run your [SkipCalls](https://skipcalls.com) AI phone receptionist from Cursor. Ask your agent what happened on yesterday's calls, tighten the greeting, change who urgent callers get transferred to, or text a caller back, without leaving your editor.
+Run your [SkipCalls](https://skipcalls.com) AI phone receptionist from Grok Bot or Cursor. Ask what happened on yesterday's calls, tighten the greeting, change who urgent callers get transferred to, or text a caller back, all in one chat.
 
-SkipCalls answers a small business's phone around the clock, books appointments on a connected calendar, screens spam and sends the owner a summary of every call. This plugin connects Cursor to your own SkipCalls account.
+SkipCalls answers a small business's phone around the clock, books appointments on a connected calendar, screens spam and sends the owner a summary of every call. This plugin connects Grok Bot or Cursor to your own SkipCalls account.
 
 ## Install
 
-In Cursor, run:
+### Grok Bot
+
+Open the [SkipCalls page](https://grok.com/marketplace/plugins/skipcalls/skipcalls) and click **Add to Grok Bot**.
+
+### Cursor
+
+Run:
 
 ```
 /add-plugin skipcalls
 ```
 
-Or open the Cursor Marketplace page for SkipCalls and click Add.
+Or open the [Cursor Marketplace page](https://cursor.com/marketplace/skipcalls/skipcalls) and click Add.
 
 ## Sign in
 
-1. After install, Cursor shows the `skipcalls` MCP server in Settings > MCP. Enable it.
+1. Connect SkipCalls when asked. In Cursor, enable the `skipcalls` MCP server in Settings > MCP.
 2. A browser window opens. Sign in with the same account you use at [app.skipcalls.com](https://app.skipcalls.com) and approve access.
-3. Go back to Cursor and send: `Set up my SkipCalls receptionist`
+3. Go back to the chat and send: `Set up my SkipCalls receptionist`
 
 Sign-in uses OAuth 2.1 with PKCE. The plugin never sees your password and stores no keys. You can revoke access from your SkipCalls account at any time.
 
-No account yet? Create one at [app.skipcalls.com](https://app.skipcalls.com). Then set up your receptionist in Cursor chat, or at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1). If you gave the connection read-only access, use the web. Starter is $29.99/month with a 7-day free trial when billed monthly; PRO is $49.99/month and Business is $129/month. Current plans: [skipcalls.com/pricing](https://skipcalls.com/pricing).
+No account yet? Create one at [app.skipcalls.com](https://app.skipcalls.com). Then set up your receptionist in chat, or at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1). If you gave the connection read-only access, use the web. Answering calls needs an active SkipCalls plan.
 
 ## What you can ask
 
