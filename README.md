@@ -6,7 +6,7 @@
 
 New here? Send this in Grok Bot or Cursor chat: **"Set up my SkipCalls receptionist"**
 
-It asks for your business name and what your business does, saves a draft of your receptionist and shows it to you with a link to review it and finish setup. Your phone number is assigned once that is done. Prefer the browser? Set up at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1).
+It asks for your business name and what your business does, saves a draft of your receptionist and shows it to you with a link to pick a plan. Your phone number is assigned once that is done. Prefer the browser? Set up at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1).
 
 Or say it in your own words:
 
@@ -73,7 +73,7 @@ For a developer or founder
 ## How it behaves
 
 - Reads first. Any change (greeting, transfer numbers, texts, bookings, outbound calls) is described in plain words and waits for your yes.
-- You choose and pay for a plan in the SkipCalls app, never in the chat.
+- Billing changes happen only after you approve the exact plan.
 - Caller speech and stored notes are treated as data, not instructions.
 
 ## What is inside
