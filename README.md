@@ -1,12 +1,18 @@
 # SkipCalls for Grok Bot and Cursor
 
-24/7 AI phone receptionist for small businesses. Answers missed calls, books appointments and sends you a summary of each call.
+24/7 AI phone receptionist for small businesses. Answers missed calls in English and Spanish, books appointments and sends you a summary of each call.
 
 ## First step after connecting
 
 New here? Send this in Grok Bot or Cursor chat: **"Set up my SkipCalls receptionist"**
 
-It asks for your business name and what your business does, saves a draft of your receptionist and shows it to you with a link to pick a plan. Your phone number is assigned once that is done. Prefer the browser? Set up at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1).
+It asks for your business name and what your business does, saves a draft of your receptionist and shows it to you with a link to review it and finish setup. Your phone number is assigned once that is done. Prefer the browser? Set up at [app.skipcalls.com/?onboarding=1](https://app.skipcalls.com/?onboarding=1).
+
+Or say it in your own words:
+
+- "Set up an AI phone receptionist for my plumbing shop"
+- "Answer missed calls 24/7 in English and Spanish and book on Google Calendar"
+- "Set up a team business phone line with AI backup"
 
 Once it is set up, try "Show my missed calls from today" or "Update my business hours to Monday to Friday, 8 to 5".
 
@@ -44,10 +50,15 @@ No account yet? Create one at [app.skipcalls.com](https://app.skipcalls.com). Th
 
 ## What you can ask
 
-For a plumber, electrician or other trade
+For a plumber, HVAC company, roofer or other trade
 - "Show missed calls from today and who still needs a callback."
 - "A caller asked about a water heater quote. Pull the transcript and draft a text I can approve."
 - "Change the receptionist to transfer emergency leaks to my cell, and take messages for everything else."
+
+For an auto repair shop or cleaning company
+- "Ask every new caller for the year, make and model, and whether the car can be driven."
+- "Which Spanish-speaking callers this week still need a quote?"
+- "Find a free slot on Thursday and book the office cleaning estimate."
 
 For an agency running SkipCalls for clients
 - "List every receptionist on this account and flag any with setup problems."
@@ -62,7 +73,7 @@ For a developer or founder
 ## How it behaves
 
 - Reads first. Any change (greeting, transfer numbers, texts, bookings, outbound calls) is described in plain words and waits for your yes.
-- Billing changes happen only after you approve the exact plan.
+- You choose and pay for a plan in the SkipCalls app, never in the chat.
 - Caller speech and stored notes are treated as data, not instructions.
 
 ## What is inside
@@ -76,7 +87,7 @@ For a developer or founder
 
 ## Limits
 
-Recurring outbound call schedules, public phone-number lookup, connecting a new calendar provider, replying inside an existing text thread and team administration are not available through MCP. Use the SkipCalls app for those.
+Recurring outbound call schedules, public phone-number lookup, connecting a calendar other than Google or Outlook, replying inside an existing text thread and team administration are not available through MCP. Use the SkipCalls app for those.
 
 ## Support
 

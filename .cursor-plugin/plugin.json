@@ -1,7 +1,7 @@
 {
   "name": "skipcalls",
-  "version": "1.0.3",
-  "description": "24/7 AI phone receptionist for small businesses. Answers missed calls, books appointments and sends you a summary of each call. New here? Send: Set up my SkipCalls receptionist",
+  "version": "1.0.4",
+  "description": "24/7 AI phone receptionist for small businesses. Answers missed calls in English and Spanish, books appointments and sends you a summary of each call. New here? Send: Set up my SkipCalls receptionist",
   "author": {
     "name": "SkipCalls",
     "email": "team@skipcalls.com"
@@ -19,6 +19,8 @@
     "sms",
     "crm",
     "small business",
+    "home services",
+    "bilingual answering",
     "mcp"
   ],
   "logo": "assets/icon.png",
